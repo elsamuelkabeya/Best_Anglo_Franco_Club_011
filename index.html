@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B.F.A Club platform - Best Franco-Anglo Club | Bridging Languages, Building Africa</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="B.F.A Club - Africa's leading bilingual platform for French & English language exchange, cultural programs, and youth entrepreneurship. Based in Nairobi, Kenya.">
+  <meta name="keywords" content="BFA Club, bilingual training, French English exchange, African entrepreneurship, cultural exchange, Nairobi, Kenya">
+  <meta name="author" content="B.F.A Club">
+  <meta property="og:title" content="B.F.A Club - Best Franco-Anglo Club">
+  <meta property="og:description" content="Bridging Languages, Building Africa">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1a237e',
+            secondary: '#ff6f00',
+            accent: '#ffffff',
+            dark: '#212121',
+            light: '#f5f5f5',
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Open Sans', 'sans-serif'],
+            accent: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #212121;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .hero-gradient {
+      background-image: linear-gradient(135deg, rgba(26, 35, 126, 0.95) 0%, rgba(26, 35, 126, 0.85) 50%, rgba(255, 111, 0, 0.3) 100%), 
+                    url('./PIC11.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    
+    .geometric-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 80%, rgba(255, 111, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+        linear-gradient(45deg, transparent 48%, rgba(255, 111, 0, 0.05) 49%, rgba(255, 111, 0, 0.05) 51%, transparent 52%),
+        linear-gradient(-45deg, transparent 48%, rgba(255, 255, 255, 0.03) 49%, rgba(255, 255, 255, 0.03) 51%, transparent 52%);
+      background-size: 100% 100%, 100% 100%, 60px 60px, 60px 60px;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #ff6f00 0%, #ff8f00 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(255, 111, 0, 0.4);
+    }
+    
+    .btn-secondary {
+      border: 2px solid white;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-secondary:hover {
+      background: white;
+      color: #1a237e;
+    }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #ff6f00;
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .section-title {
+      position: relative;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, #ff6f00, #ff8f00);
+      border-radius: 2px;
+    }
+    
+    .value-card {
+      border-top: 4px solid transparent;
+      transition: all 0.3s ease;
+    }
+    
+    .value-card:hover {
+      border-top-color: #ff6f00;
+    }
+    
+    .program-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .program-card:hover {
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    }
+    
+    .check-icon {
+      color: #4caf50;
+    }
+    
+    .back-to-top {
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .partner-logo {
+      filter: grayscale(100%);
+      opacity: 0.6;
+      transition: all 0.3s ease;
+    }
+    
+    .partner-logo:hover {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+    }
+    
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+    
+    /* African Cultures Tab Styles */
+    .culture-tab {
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .culture-tab:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+    
+    .culture-tab.active {
+      background: linear-gradient(135deg, #ff6f00 0%, #ff8f00 100%);
+      color: white;
+      border-color: transparent;
+    }
+    
+    .culture-tab.active h3 {
+      color: white;
+    }
+    
+    .culture-content {
+      display: none;
+      animation: fadeIn 0.5s ease;
+    }
+    
+    .culture-content.active {
+      display: block;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Gallery Styles - Hidden by default */
+    #gallery {
+      display: none;
+      animation: slideDown 0.6s ease;
+    }
+    
+    #gallery.show {
+      display: block;
+    }
+    
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .gallery-item:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    
+    .gallery-item img {
+      transition: transform 0.5s ease;
+    }
+    
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+    
+    /* Gallery Modal/Lightbox */
+    .gallery-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .gallery-modal.show {
+      display: flex;
+    }
+    
+    .gallery-modal img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 8px;
+    }
+    
+    .close-modal {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      color: white;
+      font-size: 40px;
+      cursor: pointer;
+    }
+  </style>
+<base target="_blank">
+</head>
+<body class="bg-white">
+  
+ <!-- Navigation -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <!-- Logo with Image -->
+      <a href="#" class="flex items-center space-x-3">
+        <img src="logo02.png" alt="B.F.A Club Logo" class="h-12 w-auto">
+        
+        <div class="hidden sm:block">
+          <h1 class="text-white font-heading font-bold text-xl">B.F.A CLUB PLATFORM</h1>
+          <p class="text-white/70 text-xs">Best Franco-Anglo Club</p>
+        </div>
+      </a>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#home" class="nav-link text-white font-medium hover:text-secondary transition">Home</a>
+          <a href="#about" class="nav-link text-white font-medium hover:text-secondary transition">About</a>
+          <a href="#vision" class="nav-link text-white font-medium hover:text-secondary transition">Vision</a>
+          <a href="#programs" class="nav-link text-white font-medium hover:text-secondary transition">Programs</a>
+          <a href="#gallery" class="nav-link text-white font-medium hover:text-secondary transition" onclick="showGallery(event)">Gallery</a>
+          <a href="#contact" class="nav-link text-white font-medium hover:text-secondary transition">Contact</a>
+          <a href="#contact" class="btn-primary px-6 py-2 rounded-full text-white font-semibold text-sm">Join Now</a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-white text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-72 h-full bg-primary shadow-2xl md:hidden z-50">
+      <div class="p-6">
+        <button id="close-menu" class="absolute top-6 right-6 text-white text-2xl">
+          <i class="fas fa-times"></i>
+        </button>
+        <div class="mt-16 space-y-6">
+          <a href="#home" class="block text-white font-medium text-lg hover:text-secondary transition">Home</a>
+          <a href="#about" class="block text-white font-medium text-lg hover:text-secondary transition">About</a>
+          <a href="#vision" class="block text-white font-medium text-lg hover:text-secondary transition">Vision</a>
+          <a href="#programs" class="block text-white font-medium text-lg hover:text-secondary transition">Programs</a>
+          <a href="#gallery" class="block text-white font-medium text-lg hover:text-secondary transition" onclick="showGallery(event)">Gallery</a>
+          <a href="#contact" class="block text-white font-medium text-lg hover:text-secondary transition">Contact</a>
+          <a href="#contact" class="btn-primary block text-center px-6 py-3 rounded-full text-white font-semibold mt-8">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative min-h-screen flex items-center geometric-pattern" style="background-color: #1a237e;">
+    <div class="absolute inset-0 hero-gradient"></div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right" data-aos-duration="1000">
+          <div class="inline-block px-4 py-2 bg-white/10 rounded-full mb-6">
+            <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Mon désir de parler</span>
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-white leading-tight mb-6">
+            Bridging <span class="text-secondary">Languages</span>,<br>
+            Building <span class="text-secondary">Africa</span>
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-white/80 mb-8 max-w-xl leading-relaxed">
+            Africa's Leading Bilingual Platform for Language Excellence, Cultural Exchange & Youth Entrepreneurship
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#programs" class="btn-primary px-8 py-4 rounded-full text-white font-semibold text-center">
+              Join Our Program <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+            <a href="#about" class="btn-secondary px-8 py-4 rounded-full text-white font-semibold text-center">
+              Learn More
+            </a>
+          </div>
+          
+          <!-- Stats -->
+          <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-white/20">
+            <div>
+              <p class="text-3xl sm:text-4xl font-heading font-bold text-secondary">4+</p>
+              <p class="text-white/70 text-sm">Months Training</p>
+            </div>
+            <div>
+              <p class="text-3xl sm:text-4xl font-heading font-bold text-secondary">2+</p>
+              <p class="text-white/70 text-sm">Languages</p>
+            </div>
+            <div>
+              <p class="text-3xl sm:text-4xl font-heading font-bold text-secondary">54</p>
+              <p class="text-white/70 text-sm">African Nations</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+          <div class="relative">
+            <div class="absolute -inset-4 bg-secondary/20 rounded-full blur-3xl"></div>
+            <div class="relative bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20">
+              <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white rounded-2xl p-6 text-center float-animation">
+                  <i class="fas fa-language text-4xl text-primary mb-3"></i>
+                  <p class="font-heading font-bold text-dark">Bilingual</p>
+                  <p class="text-sm text-gray-500">French ,English & African Languages</p>
+                </div>
+                <div class="bg-secondary rounded-2xl p-6 text-center float-animation" style="animation-delay: 0.5s;">
+                  <i class="fas fa-handshake text-4xl text-white mb-3"></i>
+                  <p class="font-heading font-bold text-white">Cultural</p>
+                  <p class="text-sm text-white/80">Exchange</p>
+                </div>
+                <div class="bg-secondary rounded-2xl p-6 text-center float-animation" style="animation-delay: 1s;">
+                  <i class="fas fa-rocket text-4xl text-white mb-3"></i>
+                  <p class="font-heading font-bold text-white">Youth</p>
+                  <p class="text-sm text-white/80">Entrepreneurship</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 text-center float-animation" style="animation-delay: 1.5s;">
+                  <i class="fas fa-globe-africa text-4xl text-primary mb-3"></i>
+                  <p class="font-heading font-bold text-dark">Pan-African</p>
+                  <p class="text-sm text-gray-500">Network</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <a href="#about" class="text-white/50 hover:text-white transition">
+        <i class="fas fa-chevron-down text-2xl"></i>
+      </a>
+    </div>
+  </section>
+
+ <!-- About Section -->
+<section id="about" class="py-20 lg:py-32 bg-light">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <!-- Image -->
+      <div data-aos="fade-right" data-aos-duration="800">
+        <div class="relative">
+          <div class="absolute -inset-4 bg-secondary/20 rounded-3xl transform rotate-3"></div>
+          <div class="relative bg-primary rounded-3xl overflow-hidden shadow-2xl">
+            <img src="./PIC11.jpeg" alt="Diverse African Professionals" class="w-full aspect-[4/3] object-cover">
+          </div>
+          <!-- Floating Badge -->
+          <div class="absolute -bottom-6 -right-6 bg-secondary rounded-2xl p-6 shadow-xl">
+            <p class="text-white font-heading font-bold text-3xl">2021</p>
+            <p class="text-white/80 text-sm">Founded</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Content -->
+      <div data-aos="fade-left" data-aos-duration="800">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Who We Are</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 mb-6 section-title pb-4">
+          About B.F.A Club
+        </h2>
+        
+        <p class="text-gray-600 text-lg leading-relaxed mb-6">
+          The Best Franco-Anglo Club is an African-based platform fostering language exchange, entrepreneurship, and cultural connection between Francophone and Anglophone communities. It serves as a hub for improving language skills, hosting networking events, and promoting bilateral cultural understanding.
+        </p>
+        
+        <p class="text-gray-600 leading-relaxed mb-8 font-accent italic text-lg">
+          "Our mission is to bridge linguistic barriers across Africa and create opportunities for young entrepreneurs in both Francophone and Anglophone countries."
+        </p>
+        
+        <h3 class="font-heading font-bold text-primary text-xl mb-4">We Specialize In:</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="flex items-start space-x-3">
+            <div class="w-10 h-10 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-comments text-secondary"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-dark">French & English</p>
+              <p class="text-sm text-gray-500">Language Development</p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-3">
+            <div class="w-10 h-10 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-globe text-secondary"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-dark">Cultural Exchange</p>
+              <p class="text-sm text-gray-500">Programs</p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-3">
+            <div class="w-10 h-10 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-lightbulb text-secondary"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-dark">Youth Entrepreneurship</p>
+              <p class="text-sm text-gray-500">Empowerment</p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-3">
+            <div class="w-10 h-10 bg-secondary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-network-wired text-secondary"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-dark">International Networking</p>
+              <p class="text-sm text-gray-500">Initiatives</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Vision & Mission Section -->
+  <section id="vision" class="py-20 lg:py-32 bg-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Vision -->
+      <div class="text-center mb-20" data-aos="fade-up" data-aos-duration="800">
+        <div class="inline-flex items-center justify-center w-20 h-20 bg-secondary/10 rounded-full mb-6">
+          <i class="fas fa-eye text-4xl text-secondary"></i>
+        </div>
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase block mb-3">Our Vision</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary max-w-4xl mx-auto leading-tight">
+          To become Africa's leading bilingual platform promoting linguistic excellence, intercultural collaboration, and youth entrepreneurship.
+        </h2>
+      </div>
+      
+      <!-- Mission -->
+      <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+        <div class="text-center mb-12">
+          <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Our Mission</span>
+          <h3 class="text-2xl sm:text-3xl font-heading font-bold text-primary mt-3">What We Strive For</h3>
+        </div>
+        
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Promote bilingual communication (French ,English & African Languages)</p>
+          </div>
+          
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Encourage African cultural exchange</p>
+          </div>
+          
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Support young entrepreneurs in cross-border trade</p>
+          </div>
+          
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Facilitate international internships and professional exposure</p>
+          </div>
+          
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Build a strong bilingual African business network</p>
+          </div>
+          
+          <div class="bg-light rounded-2xl p-6 card-hover">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mb-4">
+              <i class="fas fa-check text-white"></i>
+            </div>
+            <p class="font-semibold text-dark">Connect entrepreneurs across different African countries</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values Section -->
+  <section class="py-20 lg:py-32 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="800">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">What We Believe</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 section-title pb-4">
+          Our Core Values
+        </h2>
+      </div>
+      
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="0">
+          <div class="w-16 h-16 bg-gradient-to-br from-secondary to-orange-400 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-palette text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">Cultural Diversity</h3>
+          <p class="text-gray-600">Celebrating Africa's rich linguistic and cultural tapestry</p>
+        </div>
+        
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-gradient-to-br from-primary to-blue-600 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-crown text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">Leadership</h3>
+          <p class="text-gray-600">Empowering the next generation of African leaders</p>
+        </div>
+        
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-shield-alt text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">Integrity</h3>
+          <p class="text-gray-600">Building trust through honest, ethical practices</p>
+        </div>
+        
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-lightbulb text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">Innovation</h3>
+          <p class="text-gray-600">Driving creative solutions for continental challenges</p>
+        </div>
+        
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-heart text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">African Identity</h3>
+          <p class="text-gray-600">Proudly showcasing our heritage globally</p>
+        </div>
+        
+        <div class="value-card bg-white rounded-2xl p-8 shadow-lg card-hover" data-aos="fade-up" data-aos-delay="500">
+          <div class="w-16 h-16 bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-hands-helping text-2xl text-white"></i>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-3">Collaboration</h3>
+          <p class="text-gray-600">Uniting Francophone and Anglophone Africa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+      
+      <!-- Programs Section -->
+<section id="programs" class="py-20 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="800">
+      <span class="text-secondary font-semibold text-sm tracking-wider uppercase">What We Offer</span>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 section-title pb-4">
+        Our Programs
+      </h2>
+    </div>
+    
+    <div class="grid lg:grid-cols-3 gap-8">
+      <!-- Program 1 -->
+      <div class="program-card shadow-lg" data-aos="fade-up" data-aos-delay="0">
+        <div class="h-48 overflow-hidden">
+          <img src="./European Foreign Languages Learning - German, French, Spanish, English, Italian, Portuguese, Dutch.jfif" alt="Bilingual Training Program" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8">
+          <div class="inline-block px-4 py-1 bg-secondary/10 rounded-full mb-4">
+            <span class="text-secondary text-sm font-semibold">4 Months + 2 Weeks</span>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-4">Bilingual Training Program</h3>
+          <p class="text-gray-500 text-sm mb-4">Nairobi, Kenya</p>
+          <ul class="space-y-3">
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Online classes via Google Meet
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Public speaking training
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Cultural immersion workshops
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Business & entrepreneurship seminars
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Certification upon completion
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Program 2 -->
+      <div class="program-card shadow-lg" data-aos="fade-up" data-aos-delay="100">
+        <div class="h-48 overflow-hidden">
+          <img src="The ICF Credential Journey_ Mapping Out Your Path to Certification.jfif" alt="Certification Support" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8">
+          <div class="inline-block px-4 py-1 bg-primary/10 rounded-full mb-4">
+            <span class="text-primary text-sm font-semibold">Certification Support</span>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-4">International Certifications</h3>
+          <p class="text-gray-500 text-sm mb-4">We prepare students for:</p>
+          <ul class="space-y-3">
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              TEFL (Teaching English as a Foreign Language)
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              DELF / DALF certifications
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              International Exchange Programs
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Entrepreneurs Certification Training
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Program 3 -->
+      <div class="program-card shadow-lg" data-aos="fade-up" data-aos-delay="200">
+        <div class="h-48 overflow-hidden">
+          <img src="download (2).jfif" alt="Youth Entrepreneurship Program" class="w-full h-full object-cover">
+        </div>
+        <div class="p-8">
+          <div class="inline-block px-4 py-1 bg-green-100 rounded-full mb-4">
+            <span class="text-green-600 text-sm font-semibold">Entrepreneurship</span>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-primary mb-4">Youth Entrepreneurship Program</h3>
+          <p class="text-gray-500 text-sm mb-4">Business Development</p>
+          <ul class="space-y-3">
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Business networking forums
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Trade workshops
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Cross-border commercial missions
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Support for women & youth entrepreneurs
+            </li>
+            <li class="flex items-center text-gray-600">
+              <i class="fas fa-check-circle check-icon mr-3"></i>
+              Inter-African trade facilitation
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <!-- African Cultures Subsection -->
+    <div class="mt-20" data-aos="fade-up" data-aos-duration="800">
+      <div class="text-center mb-12">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Cultural Heritage</span>
+        <h3 class="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-primary mt-3 section-title pb-4">
+          African Cultures
+        </h3>
+        <p class="text-gray-600 text-lg mt-6 max-w-2xl mx-auto">
+          Explore the rich tapestry of African heritage, traditions, and cultural excellence
+        </p>
+      </div>
+      
+      <!-- Culture Tabs Grid -->
+      <div class="grid sm:grid-cols-2 gap-4 mb-8">
+        <div class="culture-tab bg-white border-2 border-primary/10 rounded-2xl p-6 text-center active" onclick="showCulture('heritage', this)">
+          <div class="w-14 h-14 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-users text-2xl text-secondary"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-primary">Celebrating African Heritage & Identity</h3>
+        </div>
+        
+        <div class="culture-tab bg-white border-2 border-primary/10 rounded-2xl p-6 text-center" onclick="showCulture('traditions', this)">
+          <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-book-open text-2xl text-primary"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-primary">Preserving African Traditions & Values</h3>
+        </div>
+        
+        <div class="culture-tab bg-white border-2 border-primary/10 rounded-2xl p-6 text-center" onclick="showCulture('empowerment', this)">
+          <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-fist-raised text-2xl text-green-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-primary">Empowering Africa Through Culture</h3>
+        </div>
+        
+        <div class="culture-tab bg-white border-2 border-primary/10 rounded-2xl p-6 text-center" onclick="showCulture('legacy', this)">
+          <div class="w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-landmark text-2xl text-purple-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-primary">Showcasing Africa's History, Art & Legacy</h3>
+        </div>
+      </div>
+      
+      <!-- Culture Content Areas -->
+      <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-xl">
+        <!-- Heritage Content -->
+        <div id="heritage" class="culture-content active">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center mr-4">
+              <i class="fas fa-users text-white text-xl"></i>
+            </div>
+            <h4 class="font-heading font-bold text-2xl text-primary">Celebrating African Heritage & Identity</h4>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-heart text-secondary mt-1"></i>
+                <p class="text-gray-600"><strong>Ubuntu Philosophy:</strong> Emphasizing unity, shared humanity, and the belief that "I am because we are."</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-language text-secondary mt-1"></i>
+                <p class="text-gray-600"><strong>African Languages:</strong> Celebrating linguistic diversity including Swahili, Yoruba, Lingala, Amharic, and Zulu.</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-flag text-secondary mt-1"></i>
+                <p class="text-gray-600"><strong>Cultural Pride:</strong> Reclaiming African narratives and promoting positive representations of the continent.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-globe-africa text-secondary mt-1"></i>
+                <p class="text-gray-600"><strong>Youth & Diaspora:</strong> Strengthening identity among African youth and connecting with the diaspora worldwide.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Traditions Content -->
+        <div id="traditions" class="culture-content">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center mr-4">
+              <i class="fas fa-book-open text-white text-xl"></i>
+            </div>
+            <h4 class="font-heading font-bold text-2xl text-primary">Preserving African Traditions & Values</h4>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-user-friends text-primary mt-1"></i>
+                <p class="text-gray-600"><strong>Family Systems:</strong> Respect for elders and strong extended family networks that form the backbone of communities.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-crown text-primary mt-1"></i>
+                <p class="text-gray-600"><strong>Traditional Leadership:</strong> Chieftaincy structures and community governance systems that maintain social order.</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-comments text-primary mt-1"></i>
+                <p class="text-gray-600"><strong>Oral Wisdom:</strong> Storytelling traditions passing down history, morals, and knowledge through generations.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-praying-hands text-primary mt-1"></i>
+                <p class="text-gray-600"><strong>Spiritual Heritage:</strong> The role of faith and religious practices in African societies.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Empowerment Content -->
+        <div id="empowerment" class="culture-content">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center mr-4">
+              <i class="fas fa-fist-raised text-white text-xl"></i>
+            </div>
+            <h4 class="font-heading font-bold text-2xl text-primary">Empowering Africa Through Culture</h4>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-rocket text-green-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Youth Leadership:</strong> Empowering young Africans through identity-based leadership development programs.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-tshirt text-green-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Creative Industries:</strong> Fashion including La Sape, Ankara, Dashiki, and Kente cloth promoting African aesthetics globally.</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-music text-green-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Musical Heritage:</strong> Inspired by Afro-Cuban music pioneers, Congolese rumba, Afrobeat and contemporary African music.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-briefcase text-green-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Cultural Entrepreneurship:</strong> Economic development through cultural enterprises and creative businesses.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Legacy Content -->
+        <div id="legacy" class="culture-content">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 bg-purple-600 rounded-xl flex items-center justify-center mr-4">
+              <i class="fas fa-landmark text-white text-xl"></i>
+            </div>
+            <h4 class="font-heading font-bold text-2xl text-primary">Showcasing Africa's History, Art & Legacy</h4>
+          </div>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-monument text-purple-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Ancient Civilizations:</strong> Kongo,  trade-focused Swahili city-states (800 AD),Mali Empire, Great Zimbabwe, Egyptian pyramids, and other historical wonders.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-palette text-purple-600 mt-1"></i>
+                <p class="text-gray-600"><strong>African Art:</strong> Sculpture, masks, textiles, and symbolic systems like Adinkra and Kente patterns.</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-star text-purple-600 mt-1"></i>
+                <p class="text-gray-600"><strong>African Heroes:</strong> Intellectual leaders, freedom fighters, and cultural icons who shaped the continent.</p>
+              </div>
+              <div class="flex items-start space-x-3">
+                <i class="fas fa-globe text-purple-600 mt-1"></i>
+                <p class="text-gray-600"><strong>Global Influence:</strong> Africa's cultural impact on music, fashion, literature, and art worldwide today.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Why Choose Us Section -->
+<section class="py-20 lg:py-32 bg-light">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <!-- Content -->
+      <div data-aos="fade-right" data-aos-duration="800">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Benefits</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 mb-8 section-title pb-4">
+          Why Choose B.F.A Club?
+        </h2>
+        
+        <div class="space-y-4">
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Improve bilingual fluency</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Expand professional network</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Access international exposure</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Gain business skills</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Join a Pan-African movement</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Promoting African Cultures</p>
+          </div>
+          
+          <div class="flex items-center space-x-4 bg-white rounded-xl p-4 shadow-sm card-hover">
+            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-check text-green-600"></i>
+            </div>
+            <p class="font-semibold text-dark">Gaining opportunities in International business Networks</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Image -->
+      <div data-aos="fade-left" data-aos-duration="800">
+        <div class="relative">
+          <div class="absolute -inset-4 bg-primary/10 rounded-3xl transform -rotate-3"></div>
+          <div class="relative bg-white rounded-3xl p-4 shadow-xl overflow-hidden">
+            <img src="Strategic partnerships multiply reach beyond organic growth capabilities alone_.jfif" alt="Why Choose B.F.A Club" class="w-full aspect-square object-cover rounded-2xl">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+              
+             <!-- Partner Logos -->
+<p class="text-center text-gray-500 text-sm mb-4">Trusted by leading organizations</p>
+<div class="grid grid-cols-4 gap-4">
+  <div class="partner-logo bg-white border-2 border-green-600 rounded-lg p-3 flex items-center justify-center shadow-sm">
+    <span class="text-sm font-bold text-green-600">KVSO</span>
+  </div>
+  <div class="partner-logo bg-white border-2 border-blue-600 rounded-lg p-3 flex items-center justify-center shadow-sm">
+    <span class="text-sm font-bold text-blue-600">UNESCO</span>
+  </div>
+  <div class="partner-logo bg-white border-2 border-purple-600 rounded-lg p-3 flex items-center justify-center shadow-sm">
+    <span class="text-sm font-bold text-purple-600">OIF</span>
+  </div>
+  <div class="partner-logo bg-white border-2 border-orange-500 rounded-lg p-3 flex items-center justify-center shadow-sm">
+    <span class="text-sm font-bold text-orange-500">COMMONWEALTH</span>
+  </div>
+</div>
+  </section>
+
+  <!-- Partnerships Section -->
+  <section class="py-20 lg:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="800">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Collaborations</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 section-title pb-4">
+          Our Partnerships
+        </h2>
+        <p class="text-gray-600 text-lg mt-6 max-w-2xl mx-auto">
+          B.F.A Club collaborates with organizations across Africa and beyond to create meaningful impact
+        </p>
+      </div>
+      
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-university text-2xl text-primary"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">Schools & Universities</h3>
+        </div>
+        
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-hands-helping text-2xl text-secondary"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">NGOs</h3>
+        </div>
+        
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-building text-2xl text-green-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">Public & Private Sector</h3>
+        </div>
+        
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-store text-2xl text-purple-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">Local Businesses in Kenya</h3>
+        </div>
+        
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-user-tie text-2xl text-red-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">African Entrepreneurs</h3>
+        </div>
+        
+        <div class="bg-light rounded-2xl p-8 text-center card-hover">
+          <div class="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-globe text-2xl text-teal-600"></i>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-dark">International Organizations</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section - HIDDEN by default -->
+  <section id="gallery" class="py-20 lg:py-32 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Our Moments</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 section-title pb-4">
+          Gallery
+        </h2>
+        <p class="text-gray-600 text-lg mt-6 max-w-2xl mx-auto">
+          Capturing the essence of our journey, events, and cultural celebrations
+        </p>
+        <button onclick="hideGallery()" class="mt-6 px-6 py-2 bg-primary text-white rounded-full hover:bg-secondary transition">
+          <i class="fas fa-times mr-2"></i>Close Gallery
+        </button>
+      </div>
+      
+      <!-- Gallery Grid - 40 Images -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+        <!-- Gallery Items 1-40 -->
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-1.jpg')">
+          <img src="PIC1.jpeg" alt="Gallery Image 1" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-2.jpg')">
+          <img src="PIC2.jpeg" alt="Gallery Image 2" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-3.jpg')">
+          <img src="PIC3.jpeg" alt="Gallery Image 3" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-4.jpg')">
+          <img src="PIC4.jpeg" alt="Gallery Image 4" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-5.jpg')">
+          <img src="PIC5.jpeg" alt="Gallery Image 5" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-6.jpg')">
+          <img src="PIC6.jpeg" alt="Gallery Image 6" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-7.jpg')">
+          <img src="PIC7.jpeg" alt="Gallery Image 7" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-8.jpg')">
+          <img src="PIC8.jpeg" alt="Gallery Image 8" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-9.jpg')">
+          <img src="PIC9.jpeg" alt="Gallery Image 9" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-10.jpg')">
+          <img src="PIC10.jpeg" alt="Gallery Image 10" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-11.jpg')">
+          <img src="PIC11.jpeg" alt="Gallery Image 11" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-12.jpg')">
+          <img src="PIC12.jpeg" alt="Gallery Image 12" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-13.jpg')">
+          <img src="PIC13.jpeg" alt="Gallery Image 13" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-14.jpg')">
+          <img src="PIC14.jpeg" alt="Gallery Image 14" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-15.jpg')">
+          <img src="PIC15.jpeg" alt="Gallery Image 15" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-16.jpg')">
+          <img src="PIC16.jpeg" alt="Gallery Image 16" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-17.jpg')">
+          <img src="PIC17.jpeg" alt="Gallery Image 17" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-18.jpg')">
+          <img src="PIC18.jpeg" alt="Gallery Image 18" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-19.jpg')">
+          <img src="PIC19.jpeg" alt="Gallery Image 19" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-20.jpg')">
+          <img src="PIC20.jpeg" alt="Gallery Image 20" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-21.jpg')">
+          <img src="PIC21.jpeg" alt="Gallery Image 21" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-22.jpg')">
+          <img src="PIC22.jpeg" alt="Gallery Image 22" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-23.jpg')">
+          <img src="PIC23.jpeg" alt="Gallery Image 23" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-24.jpg')">
+          <img src="PIC24.jpeg" alt="Gallery Image 24" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-25.jpg')">
+          <img src="PIC25.jpeg" alt="Gallery Image 25" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-26.jpg')">
+          <img src="PIC26.jpeg" alt="Gallery Image 26" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-27.jpg')">
+          <img src="PIC27.jpeg" alt="Gallery Image 27" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-28.jpg')">
+          <img src="PIC28.jpeg" alt="Gallery Image 28" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-29.jpg')">
+          <img src="PIC29.jpeg" alt="Gallery Image 29" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-30.jpg')">
+          <img src="PIC30.jpeg" alt="Gallery Image 30" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-31.jpg')">
+          <img src="WhatsApp Image 2026-02-16 at 3.32.40 PM.jpeg" alt="Gallery Image 31" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-32.jpg')">
+          <img src="PIC31.jpeg" alt="Gallery Image 32" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-33.jpg')">
+          <img src="PIC32.jpeg" alt="Gallery Image 33" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-34.jpg')">
+          <img src="PIC33.jpeg" alt="Gallery Image 34" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-35.jpg')">
+          <img src="PIC34.jpeg" alt="Gallery Image 35" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-36.jpg')">
+          <img src="PIC35.jpeg" alt="Gallery Image 36" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-37.jpg')">
+          <img src="PIC36.jpeg" alt="Gallery Image 37" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-38.jpg')">
+          <img src="PIC14.jpeg" alt="Gallery Image 38" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-39.jpg')">
+          <img src="PIC3.jpeg" alt="Gallery Image 39" class="w-full h-full object-cover">
+        </div>
+        <div class="gallery-item aspect-square bg-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="openModal('gallery-40.jpg')">
+          <img src="PIC9.jpeg" alt="Gallery Image 40" class="w-full h-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Modal -->
+  <div id="galleryModal" class="gallery-modal" onclick="closeModal()">
+    <span class="close-modal" onclick="closeModal()">&times;</span>
+    <img id="modalImage" src="" alt="Gallery Image">
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 lg:py-32 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="800">
+        <span class="text-secondary font-semibold text-sm tracking-wider uppercase">Connect With Us</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-primary mt-3 section-title pb-4">
+          Get In Touch
+        </h2>
+      </div>
+      
+      <div class="grid lg:grid-cols-2 gap-12">
+       <!-- Contact Form -->
+<div class="bg-white rounded-3xl p-8 lg:p-12 shadow-xl" data-aos="fade-right" data-aos-duration="800">
+  <h3 class="font-heading font-bold text-2xl text-primary mb-6">Send us a message</h3>
+  <form id="whatsapp-form" class="space-y-6">
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-2">Full Name </label>
+        <input type="text" id="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition" placeholder="Your name">
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-2">Email </label>
+        <input type="email" id="email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition" placeholder="your@email.com">
+      </div>
+    </div>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+      <input type="tel" id="phone" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition" placeholder="+254...">
+    </div>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-2">Message </label>
+      <textarea id="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition resize-none" placeholder="How can we help you?"></textarea>
+    </div>
+    <button type="submit" class="btn-primary w-full py-4 rounded-xl text-white font-semibold">
+      Send via WhatsApp <i class="fab fa-whatsapp ml-2 text-xl"></i>
+    </button>
+  </form>
+</div>
+        
+        <!-- Contact Info -->
+        <div data-aos="fade-left" data-aos-duration="800">
+          <div class="space-y-8">
+            <div class="flex items-start space-x-4">
+              <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fas fa-map-marker-alt text-2xl text-secondary"></i>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-primary mb-1">Address</h4>
+                <p class="text-gray-600">10th Floor, Karuna Road, Western Heights, Westlands (Behind Sarit Centre), Nairobi, Kenya</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+              <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fas fa-envelope text-2xl text-secondary"></i>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-primary mb-1">Email</h4>
+                <a href="mailto:bfaclub2024@gmail.com" class="text-gray-600 hover:text-secondary transition">bfaclub2024@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+              <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fas fa-phone text-2xl text-secondary"></i>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-lg text-primary mb-1">Phone</h4>
+                <a href="tel:+254113302928" class="text-gray-600 hover:text-secondary transition block">+254 113 302 928</a>
+                <a href="tel:+254797142485" class="text-gray-600 hover:text-secondary transition block">+254 797 142 485</a>
+              </div>
+            </div>
+            
+            <!-- Social Media -->
+            <div class="pt-8 border-t border-gray-200">
+              <h4 class="font-heading font-bold text-lg text-primary mb-4">Follow Us</h4>
+              <div class="flex space-x-4">
+                <a href="https://www.facebook.com/profile.php?id=61588552066475" class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-secondary transition">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-secondary transition">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/samuel_kabeya_ministries?igsh=MXRkazh6aG52MGRtbQ==" class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-secondary transition">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/samuel-kabeya-63018a39a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-secondary transition">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://youtube.com/@samuelkabeya01?si=btJceD7PzC3cIkhJ" class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white hover:bg-secondary transition">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Footer -->
+<footer class="bg-primary text-white py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <!-- Logo & Description -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center space-x-3 mb-6">
+          <img src="logo02.png" alt="B.F.A Club Logo" class="h-12 w-auto">
+          
+          <div>
+            <h3 class="font-heading font-bold text-xl">B.F.A CLUB</h3>
+            <p class="text-white/60 text-sm">Best Franco-Anglo Club</p>
+          </div>
+        </div>
+        <p class="text-white/70 leading-relaxed max-w-md">
+          Africa's leading bilingual platform promoting linguistic excellence, intercultural collaboration, and youth entrepreneurship across the continent.
+        </p>
+        <p class="text-secondary font-accent italic mt-4">"Bridging Languages, Building Africa"</p>
+      </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-bold text-lg mb-6">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#home" class="text-white/70 hover:text-secondary transition">Home</a></li>
+            <li><a href="#about" class="text-white/70 hover:text-secondary transition">About Us</a></li>
+            <li><a href="#vision" class="text-white/70 hover:text-secondary transition">Vision & Mission</a></li>
+            <li><a href="#programs" class="text-white/70 hover:text-secondary transition">Programs</a></li>
+            <li><a href="#gallery" class="text-white/70 hover:text-secondary transition" onclick="showGallery(event)">Gallery</a></li>
+            <li><a href="#contact" class="text-white/70 hover:text-secondary transition">Contact</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-heading font-bold text-lg mb-6">Contact</h4>
+          <ul class="space-y-3 text-white/70">
+            <li class="flex items-start space-x-3">
+              <i class="fas fa-map-marker-alt mt-1"></i>
+              <span>Nairobi, Kenya</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fas fa-envelope"></i>
+              <span>bfaclub2024@gmail.com</span>
+            </li>
+            <li class="flex items-center space-x-3">
+              <i class="fas fa-phone"></i>
+              <span>+254 113 302 928</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+     <!-- Bottom Bar -->
+<div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
+  <p class="text-white/50 text-sm">&copy; 2026 B.F.A Club. All Rights Reserved.</p>
+  
+  <p class="text-white/50 text-sm">
+    Designed by <span class="text-secondary font-semibold">Kabeya Tech Group</span>
+  </p>
+  
+  <div class="flex space-x-6">
+    <a href="#" class="text-white/50 hover:text-secondary transition text-sm">Privacy Policy</a>
+    <a href="#" class="text-white/50 hover:text-secondary transition text-sm">Terms of Service</a>
+  </div>
+</div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top fixed bottom-8 right-8 w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white shadow-lg hover:bg-orange-600 transition z-50">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+    // Initialize AOS Animation
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 100
+    });
+    
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        navbar.classList.add('bg-primary', 'shadow-lg');
+        navbar.classList.remove('bg-transparent');
+      } else {
+        navbar.classList.remove('bg-primary', 'shadow-lg');
+        navbar.classList.add('bg-transparent');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const closeMenuBtn = document.getElementById('close-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.add('open');
+    });
+    
+    closeMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+      });
+    });
+    
+    // Back to top button
+    const backToTopBtn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+    
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        if (this.getAttribute('href') !== '#gallery') {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        }
+      });
+    });
+    
+    // African Cultures Tab Function
+    function showCulture(cultureId, element) {
+      document.querySelectorAll('.culture-content').forEach(content => {
+        content.classList.remove('active');
+      });
+      
+      document.querySelectorAll('.culture-tab').forEach(tab => {
+        tab.classList.remove('active');
+      });
+      
+      document.getElementById(cultureId).classList.add('active');
+      element.classList.add('active');
+    }
+    
+    // Gallery Show/Hide Functions
+    function showGallery(e) {
+      if (e) e.preventDefault();
+      const gallery = document.getElementById('gallery');
+      gallery.classList.add('show');
+      gallery.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      
+      // Close mobile menu if open
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenu.classList.contains('open')) {
+        mobileMenu.classList.remove('open');
+      }
+    }
+    
+    function hideGallery() {
+      const gallery = document.getElementById('gallery');
+      gallery.classList.remove('show');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    
+    // Gallery Modal Functions
+    function openModal(imageSrc) {
+      const modal = document.getElementById('galleryModal');
+      const modalImg = document.getElementById('modalImage');
+      modalImg.src = imageSrc;
+      modal.classList.add('show');
+    }
+    
+    function closeModal() {
+      const modal = document.getElementById('galleryModal');
+      modal.classList.remove('show');
+    }
+    
+    // WhatsApp Form
+    document.getElementById('whatsapp-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      const message = document.getElementById('message').value;
+      
+      const whatsappNumber = '254113302928';
+      
+      let whatsappMessage = `New Message from B.F.A Club Website%0A%0A`;
+      whatsappMessage += `Name: ${name}%0A`;
+      whatsappMessage += `Email: ${email}%0A`;
+      if (phone) {
+        whatsappMessage += `Phone: ${phone}%0A`;
+      }
+      whatsappMessage += `%0AMessage:%0A${message}`;
+      
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+      
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
